@@ -4,3 +4,5 @@ __pycache__/
 data/processed/*.parquet
 .env
 .DS_Store
+
+anaconda_projects/
